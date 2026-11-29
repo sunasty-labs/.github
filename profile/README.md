@@ -16,12 +16,12 @@ Sunasty Labs maintains standalone open-source building blocks extracted from pro
 
 ### Core Libraries & CLIs (`sunasty-labs`)
 
-| Package | Focus | Live Browser Demo | Status |
+| Package | Focus | Live Browser Demo | Release |
 | :--- | :--- | :--- | :--- |
-| `en16931-parser` | Factur-X / EN 16931 / ZUGFeRD / XRechnung CII & UBL XML parser, XXE guard, and arithmetic validator | [sunasty.com/einvoice-viewer/](https://sunasty.com/einvoice-viewer/) | In progress |
-| `pii-scrub` | Reversible PII redactor (IBAN, Luhn cards, IPv4, emails, phones, regional national IDs) and CSV/JSON scrubber | [sunasty.com/pii-redactor/](https://sunasty.com/pii-redactor/) | In progress |
-| `email-header-forensics` | RFC 5322/2047 email header forensics, hop-by-hop `Received` latency waterfall, and SPF/DKIM/DMARC analyzer | [sunasty.com/email-header-analyzer/](https://sunasty.com/email-header-analyzer/) | In progress |
-| `asn1-pki` | Zero-dependency ASN.1/DER parser, X.509 & CSR inspector, CA/B Forum linter, and PEM encoder | [sunasty.com/csr-decoder/](https://sunasty.com/csr-decoder/) | In progress |
+| [`en16931-parser`](https://github.com/sunasty-labs/en16931-parser) | Factur-X / EN 16931 / ZUGFeRD / XRechnung CII & UBL XML parser, XXE guard, and arithmetic validator | [sunasty.com/einvoice-viewer/](https://sunasty.com/einvoice-viewer/) | `v1.0.0` |
+| [`pii-scrub`](https://github.com/sunasty-labs/pii-scrub) | Reversible PII redactor (IBAN, Luhn cards, IPv4, emails, phones, regional national IDs) and CSV/JSON scrubber | [sunasty.com/pii-redactor/](https://sunasty.com/pii-redactor/) | `v1.0.0` |
+| [`email-header-forensics`](https://github.com/sunasty-labs/email-header-forensics) | RFC 5322/2047 email header forensics, hop-by-hop `Received` latency waterfall, and SPF/DKIM/DMARC analyzer | [sunasty.com/email-header-analyzer/](https://sunasty.com/email-header-analyzer/) | `v1.0.0` |
+| [`asn1-pki`](https://github.com/sunasty-labs/asn1-pki) | Zero-dependency ASN.1/DER parser, X.509 & CSR inspector, CA/B Forum linter, and WebCrypto CSR builder | [sunasty.com/csr-decoder/](https://sunasty.com/csr-decoder/) | `v1.0.0` |
 
 ### Existing Standalone Libraries & Extensions (`bsulyan` / `@sunasty` / `sunasty.com`)
 

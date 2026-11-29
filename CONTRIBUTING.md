@@ -6,11 +6,11 @@ Thank you for your interest in contributing to Sunasty Labs packages. These libr
 
 Every repository in `sunasty-labs` follows strict design invariants:
 
-1. **Zero runtime dependencies**: Core libraries must not add entries to `dependencies` in `package.json`. Standard library APIs and Web/ECMAScript primitives only.
-2. **No network, filesystem, or DOM coupling in core**: Parsers, redactors, and encoders must accept strings or `Uint8Array` and run identically in Node.js, Deno, Bun, Web Workers, and browsers. (CLI binaries isolate `node:fs` and `process` usage under `bin/`.)
-3. **Deterministic, bounded execution**: Reject malformed, oversized, or hostile inputs cleanly without throwing unhandled crashes, catastrophic regex backtracking (ReDoS), or external XML entity resolution (XXE).
-4. **Type safety**: Maintain accurate TypeScript definitions (`index.d.ts` or generated `.d.ts` exports) matching the public ESM API.
-5. **100% testability**: Every bug fix or feature must ship with automated tests runnable locally via `node --test`.
+1. **Zero runtime dependencies**: Core libraries must not add entries to `dependencies` in `package.json`, `Cargo.toml`, `pubspec.yaml`, `composer.json`, or `go.mod`. Standard library APIs and Web/ECMAScript primitives only.
+2. **No network, filesystem, or DOM coupling in core**: Parsers, redactors, and encoders must stay pure across JS/TS (`Node.js`, Deno, Bun, Web Workers, browsers) as well as Go, Rust, Dart, and PHP ports. (CLI binaries isolate `node:fs` and `process` usage under `bin/`.)
+3. **Deterministic, bounded execution**: Reject malformed, oversized, or hostile inputs cleanly without unhandled crashes, catastrophic regex backtracking (ReDoS), or external XML entity resolution (XXE).
+4. **Type safety & schemas**: Maintain accurate TypeScript definitions (`index.d.ts` or generated `.d.ts`), strict Rust/Go/Dart/PHP types, or strict MkDocs schemas (`mkdocs build --strict`).
+5. **100% testability**: Every bug fix or feature must ship with automated tests runnable locally (`npm test`, `go test ./...`, `cargo test`, `dart test`, `php tests/...`, or `mkdocs build --strict`).
 
 ## Before You Start
 
@@ -28,11 +28,7 @@ Every repository in `sunasty-labs` follows strict design invariants:
    - valid standard inputs,
    - edge cases and boundary sizes,
    - malformed or adversarial inputs (e.g. `<!DOCTYPE>`/`<!ENTITY>` XML bombs, ReDoS patterns, truncated ASN.1 lengths, bad IBAN/Luhn checksums, folded headers).
-4. Verify locally before opening a PR:
-   ```bash
-   npm test
-   ```
-   Also run the repository's `typecheck` or `lint` script if defined in `package.json`.
+4. Verify locally before opening a PR using the repository's native toolchain (`npm test`, `go test ./...`, `cargo test && cargo clippy`, `dart analyze && dart test`, `php`, or `mkdocs build --strict`).
 
 ## Commit Messages
 

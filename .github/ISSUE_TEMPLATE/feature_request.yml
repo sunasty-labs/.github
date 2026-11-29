@@ -1,0 +1,31 @@
+name: Feature request
+description: Propose a new specification field, format preset, or API improvement.
+title: "feat: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Every package in `sunasty-labs` enforces zero runtime dependencies and zero network/DOM calls in core.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Use case / problem to solve
+      description: Describe the format rule, standard profile, or developer problem you are hitting.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed API or behavior
+      description: Show an example function signature or CLI flag.
+      render: ts
+    validations:
+      required: true
+  - type: checkboxes
+    id: invariants
+    attributes:
+      label: Design alignment
+      options:
+        - label: This capability can be implemented with zero runtime dependencies and zero network calls.
+          required: true

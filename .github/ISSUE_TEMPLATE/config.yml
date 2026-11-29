@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Live Zero-Upload Browser Tools
+    url: https://sunasty.com/
+    about: Run the interactive client-side tools directly in your browser.
+  - name: Security Vulnerability Disclosure
+    url: https://github.com/sunasty-labs/.github/blob/main/SECURITY.md
+    about: Report security flaws privately instead of opening a public issue.

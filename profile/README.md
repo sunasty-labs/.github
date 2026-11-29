@@ -40,6 +40,12 @@ Sunasty Labs maintains standalone open-source building blocks extracted from pro
 | [`color-picker`](https://github.com/sunasty-labs/color-picker) | Manifest V3 OKLCH Eyedropper & WCAG Extension | [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/jcjfhbbmbnehefadhmhhegoccbdcfkgm) |
 | [`docs`](https://github.com/sunasty-labs/docs) | Developer Documentation | [sunasty-docs.readthedocs.io](https://sunasty-docs.readthedocs.io/en/latest/) |
 
+## Documentation & Agent Tooling
+
+- **Developer Documentation**: [sunasty-docs.readthedocs.io](https://sunasty-docs.readthedocs.io/en/latest/)
+- **Machine-Readable Doc Indexes**: [`llms.txt`](https://sunasty-docs.readthedocs.io/en/latest/llms.txt) · [`llms-full.txt`](https://sunasty-docs.readthedocs.io/en/latest/llms-full.txt)
+- **Declarative Agent Skills (`agentskills.io`)**: [`sunasty-labs/skills`](https://github.com/sunasty-labs/skills) (`npx skills add sunasty-labs/skills`)
+
 ## Contributing & Governance
 
 - [Contributing Guide](https://github.com/sunasty-labs/.github/blob/main/CONTRIBUTING.md)

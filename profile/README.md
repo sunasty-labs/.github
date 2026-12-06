@@ -38,8 +38,9 @@ Sunasty Labs maintains standalone open-source building blocks extracted from pro
 | [`color-math-go`](https://github.com/sunasty-labs/color-math-go) | Go (`github.com/sunasty-labs/color-math-go`) | [pkg.go.dev](https://pkg.go.dev/github.com/sunasty-labs/color-math-go) |
 | [`sunasty-color-math` (PyPI)](https://pypi.org/project/sunasty-color-math/) | Python (`pypi.org/project/sunasty-color-math/`) | [PyPI](https://pypi.org/project/sunasty-color-math/) |
 | [`qr-scanner`](https://github.com/sunasty-labs/qr-scanner) | Manifest V3 Offline QR Extension | [Chrome](https://chromewebstore.google.com/detail/sunasty-qr-code-scanner-g/fbiighpklpogdbnhdapbiijcadhlijcb) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/sunasty-qr-code-scanner-genera/) · [Edge](https://microsoftedge.microsoft.com/addons/detail/npbppaegpbeefpfaffjgphjecmgbngab) |
-| [`color-picker`](https://github.com/sunasty-labs/color-picker) | Manifest V3 OKLCH Eyedropper & WCAG Extension | [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/jcjfhbbmbnehefadhmhhegoccbdcfkgm) |
-| [`docs`](https://github.com/sunasty-labs/docs) | Developer Documentation | [sunasty-docs.readthedocs.io](https://sunasty-docs.readthedocs.io/en/latest/) |
+| [`color-picker`](https://github.com/sunasty-labs/color-picker) | Manifest V3 OKLCH Eyedropper & WCAG Extension | [Firefox](https://addons.mozilla.org/en-US/firefox/addon/sunasty-color-picker/) · [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/jcjfhbbmbnehefadhmhhegoccbdcfkgm) |
+| [com.sunasty.app](https://sunasty.com/) | Android TWA Offline File Suite (246 tools) | [Google Play](https://play.google.com/store/apps/details?id=com.sunasty.app) |
+| [docs](https://github.com/sunasty-labs/docs) | Developer Documentation | [sunasty-docs.readthedocs.io](https://sunasty-docs.readthedocs.io/en/latest/) |
 
 ## Documentation & Agent Tooling
 
